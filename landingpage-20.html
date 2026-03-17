@@ -1,0 +1,1170 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AkFina - Sistem Manajemen Keuangan Keluarga & Investasi</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        html { scroll-behavior: smooth; }
+        body { font-family: 'Inter', sans-serif; background-color: #f8faf9; }
+        .bg-akfina-gradient { background: linear-gradient(135deg, #117826 0%, #1c9d38 100%); }
+        .card-shadow { box-shadow: 0 10px 40px -10px rgba(0,0,0,0.08); }
+        .bg-footer { background-color: #1e1e38; }
+
+        /* Custom Animations */
+        .hover-lift { transition: transform 0.3s ease, box-shadow 0.3s ease; }
+        .hover-lift:hover { transform: translateY(-5px); box-shadow: 0 20px 40px -10px rgba(0,0,0,0.12); }
+    </style>
+</head>
+<body class="text-slate-800 selection:bg-green-200 selection:text-green-900">
+
+    <nav class="bg-white/80 backdrop-blur-md shadow-sm sticky top-0 z-50 border-b border-slate-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex justify-between items-center h-20">
+            <div class="font-bold text-2xl text-green-700 tracking-tight">AkFina</div>
+            <div class="hidden md:flex space-x-8 text-sm font-semibold text-slate-600 items-center">
+                <a href="#problem" class="hover:text-green-700 transition">Mengapa AkFina?</a>
+                <a href="#features" class="hover:text-green-700 transition">Features</a>
+                <a href="#pricing" class="hover:text-green-700 transition">Pricing</a>
+                <a href="#contact" class="hover:text-green-700 transition">FAQ</a>
+                <a href="#cta" class="bg-green-700 text-white px-6 py-2.5 rounded-full hover:bg-green-800 transition shadow-md shadow-green-700/20">Start Using AkFina</a>
+            </div>
+            <button class="md:hidden text-slate-600 hover:text-green-700 transition" onclick="toggleMobileMenu()">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                </svg>
+            </button>
+        </div>
+        <div id="mobileMenu" class="hidden md:hidden bg-white border-t border-slate-100 py-4">
+            <div class="flex flex-col space-y-4 px-4">
+                <a href="#problem" class="text-slate-600 hover:text-green-700 transition font-semibold">Mengapa AkFina?</a>
+                <a href="#features" class="text-slate-600 hover:text-green-700 transition font-semibold">Features</a>
+                <a href="#pricing" class="text-slate-600 hover:text-green-700 transition font-semibold">Pricing</a>
+                <a href="#contact" class="text-slate-600 hover:text-green-700 transition font-semibold">Kontak</a>
+                <a href="#cta" class="bg-green-700 text-white px-6 py-2.5 rounded-full hover:bg-green-800 transition shadow-md shadow-green-700/20 text-center">Start Using AkFina</a>
+            </div>
+        </div>
+    </nav>
+
+    <script>
+        function toggleMobileMenu() {
+            const menu = document.getElementById('mobileMenu');
+            menu.classList.toggle('hidden');
+        }
+    </script>
+
+     <section class="bg-akfina-gradient text-white pt-16 pb-24 relative overflow-hidden rounded-b-[40px] mx-4 sm:mx-8 mt-4 shadow-2xl shadow-green-900/20">
+        <div class="absolute inset-0 opacity-10" style="background-image: radial-gradient(circle at 2px 2px, white 1px, transparent 0); background-size: 32px 32px;"></div>
+ 
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 grid lg:grid-cols-2 gap-12 items-center">
+            <div class="pr-8">
+                <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/10 backdrop-blur-sm border border-white/20 mb-6 text-sm font-medium">
+                    <span class="flex h-2 w-2 relative"><span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-green-300 opacity-75"></span><span class="relative inline-flex rounded-full h-2 w-2 bg-green-400"></span></span>
+                    AkFina by Aktiva, Sistem Perencanaan Keuangan Keluarga
+                </div>
+                <h1 class="text-4xl md:text-6xl font-bold leading-tight mb-6 tracking-tight">Kelola Keuangan, Investasi, dan Dana Keluarga dalam Satu Dashboard</h1>
+                <p class="text-lg text-green-50 mb-8 leading-relaxed opacity-90">AkFina membantu keluarga dan profesional memantau cashflow, investasi, dan perencanaan masa depan secara terstruktur dan transparan. Tidak perlu lagi spreadsheet yang rumit atau catatan keuangan yang tersebar di banyak tempat.</p>
+                <div class="flex flex-col sm:flex-row gap-4">
+                    <a href="#" class="bg-white text-green-800 font-bold px-8 py-3.5 rounded-full hover:bg-slate-50 transition shadow-[0_8px_30px_rgb(255,255,255,0.2)] text-center">Start Using AkFina</a>
+                    <a href="#" class="border-2 border-white/50 text-white font-bold px-8 py-3.5 rounded-full hover:bg-white/10 transition text-center backdrop-blur-sm">Try Demo</a>
+                </div>
+            </div>
+            <div class="relative hidden lg:block">
+                <div class="absolute inset-0 bg-gradient-to-tr from-green-400/20 to-transparent rounded-3xl blur-2xl"></div>
+                <div class="w-full h-[450px] bg-white/10 rounded-3xl backdrop-blur-md border border-white/20 flex items-center justify-center p-4 relative z-10 shadow-2xl">
+                    <div class="w-full h-full bg-slate-100/90 rounded-2xl overflow-hidden relative">
+                        <img 
+                            src="https://res.cloudinary.com/dnkkytylt/image/upload/v1773282635/akfina-hero-img_tcmq90.webp"
+                            alt="Pasangan melihat kondisi keuangan melalui tablet"
+                            class="w-full h-full object-cover"
+                        />
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+       <style>
+        .prob-card {
+            position: relative;
+            border-radius: 24px;
+            overflow: hidden;
+            transition: transform 0.35s ease, box-shadow 0.35s ease;
+            cursor: default;
+            padding: 28px;
+            display: flex;
+            align-items: center;
+            gap: 22px;
+        }
+        .prob-card:hover { transform: translateY(-6px); }
+ 
+        /* Shimmer sweep on hover */
+        .prob-card::after {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(135deg, rgba(255,255,255,0.22) 0%, transparent 55%);
+            opacity: 0;
+            transition: opacity 0.35s ease;
+            pointer-events: none;
+            border-radius: 24px;
+        }
+        .prob-card:hover::after { opacity: 1; }
+ 
+        /* Left icon box */
+        .prob-icon-box {
+            flex-shrink: 0;
+            width: 72px;
+            height: 72px;
+            border-radius: 18px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            overflow: hidden;
+        }
+        /* Subtle noise texture inside icon box */
+        .prob-icon-box::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            border-radius: 18px;
+            background-image: radial-gradient(circle at 30% 30%, rgba(255,255,255,0.35) 0%, transparent 65%);
+        }
+ 
+        .prob-badge {
+            display: inline-block;
+            font-size: 9px;
+            font-weight: 800;
+            letter-spacing: 0.13em;
+            text-transform: uppercase;
+            padding: 3px 10px;
+            border-radius: 99px;
+            margin-bottom: 10px;
+        }
+        .prob-title {
+            font-size: 16px;
+            font-weight: 800;
+            line-height: 1.35;
+            margin-bottom: 4px;
+            color: #1e293b;
+        }
+        .prob-desc {
+            font-size: 13px;
+            line-height: 1.75;
+            color: #64748b;
+        }
+ 
+        /* Left accent line */
+        .prob-card .prob-accent {
+            position: absolute;
+            left: 0; top: 0; bottom: 0;
+            width: 4px;
+            border-radius: 4px 0 0 4px;
+        }
+    </style>
+ 
+    <section id="problem" class="py-24 relative overflow-hidden bg-slate-50">
+        <div class="absolute top-0 right-0 w-[500px] h-[500px] bg-rose-100 rounded-full filter blur-[130px] opacity-50 pointer-events-none"></div>
+        <div class="absolute bottom-0 left-0 w-[400px] h-[400px] bg-violet-100 rounded-full filter blur-[120px] opacity-40 pointer-events-none"></div>
+ 
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <!-- Header -->
+            <div class="text-center mb-14">
+                <span class="text-green-600 font-bold tracking-wider text-sm uppercase bg-green-50 px-3 py-1 rounded-full">Realita Finansial</span>
+                <h2 class="text-3xl md:text-5xl font-extrabold text-slate-900 mb-4 tracking-tight leading-tight">Gaji Terus Masuk,<br class="hidden md:block"> Tapi Kenapa Keuangan Masih Jadi Misteri?</h2>
+                <p class="text-slate-500 max-w-xl mx-auto text-base leading-relaxed">Ini bukan soal besar atau kecilnya penghasilan. Ini soal apakah ada sistem yang membantu kamu melihat ke mana uang pergi, apa yang harus disiapkan, dan langkah apa yang paling mendesak untuk dilakukan sekarang.</p>
+            </div>
+ 
+            <div class="grid md:grid-cols-2 gap-5">
+ 
+                <!-- Card 1: Cashflow -->
+                <div class="prob-card shadow-lg shadow-red-200/50" style="background: linear-gradient(145deg, #fff1f2 0%, #ffe4e6 100%); border: 1px solid #fecaca;">
+                    <div class="prob-accent" style="background: linear-gradient(to bottom, #ef4444, #f43f5e);"></div>
+                    <!-- Icon box -->
+                    <div class="prob-icon-box" style="background: linear-gradient(135deg, #fecaca 0%, #fda4af 100%);">
+                        <svg viewBox="0 0 56 56" width="44" height="44" xmlns="http://www.w3.org/2000/svg" style="position:relative;z-index:1;">
+                            <!-- Wallet -->
+                            <rect x="8" y="22" width="36" height="26" rx="6" fill="white" opacity="0.95"/>
+                            <rect x="8" y="22" width="36" height="10" rx="5" fill="#ef4444"/>
+                            <circle cx="26" cy="27" r="3" fill="rgba(255,255,255,0.45)"/>
+                            <!-- Flying bill -->
+                            <g style="animation: flyMoney1 2.8s ease-in-out infinite;">
+                                <rect x="34" y="8" width="18" height="11" rx="3" fill="white" opacity="0.9" stroke="#fca5a5" stroke-width="1"/>
+                                <text x="43" y="16" font-size="5.5" fill="#ef4444" font-weight="800" text-anchor="middle">Rp</text>
+                            </g>
+                            <!-- Question marks -->
+                            <text x="18" y="42" font-size="10" fill="#ef4444" opacity="0.4" font-weight="900">?</text>
+                            <text x="28" y="40" font-size="7" fill="#ef4444" opacity="0.3" font-weight="800">?</text>
+                        </svg>
+                    </div>
+                    <!-- Text -->
+                    <div style="flex:1">
+                        <span class="prob-badge" style="background:#ef4444;color:#ffffff;">Arus Kas</span>
+                        <p class="prob-title">Merasa Baik-Baik Saja, Padahal Bocor</p>
+                        <p class="prob-desc">Selama masih ada sisa di akhir bulan, keuangan terasa aman. Padahal ada risiko yang tersembunyi. Bergantung pada satu penghasilan, pengeluaran besar, tanpa alokasi dana yang jelas.
+                    </p>
+                    </div>
+                </div>
+ 
+                <!-- Card 2: Hutang Tidak Terstruktur -->
+                <div class="prob-card shadow-lg shadow-orange-200/50" style="background: linear-gradient(145deg, #fff7ed 0%, #ffedd5 100%); border: 1px solid #fed7aa;">
+                    <div class="prob-accent" style="background: linear-gradient(to bottom, #f97316, #ea580c);"></div>
+                    <div class="prob-icon-box" style="background: linear-gradient(135deg, #fed7aa 0%, #fdba74 100%);">
+                        <svg viewBox="0 0 56 56" width="44" height="44" xmlns="http://www.w3.org/2000/svg" style="position:relative;z-index:1;">
+                            <rect x="10" y="38" width="34" height="8" rx="3" fill="white" opacity="0.9"/>
+                            <text x="27" y="45" font-size="6" text-anchor="middle" fill="#ea580c" font-weight="700">KPR</text>
+                            <rect x="10" y="28" width="34" height="8" rx="3" fill="white" opacity="0.75"/>
+                            <text x="27" y="35" font-size="6" text-anchor="middle" fill="#ea580c" font-weight="700">Kredit Motor</text>
+                            <rect x="10" y="18" width="34" height="8" rx="3" fill="white" opacity="0.58"/>
+                            <text x="27" y="25" font-size="6" text-anchor="middle" fill="#ea580c" font-weight="700">KTA</text>
+                            <rect x="10" y="8" width="34" height="8" rx="3" fill="white" opacity="0.4"/>
+                            <text x="27" y="15" font-size="6" text-anchor="middle" fill="#ea580c" font-weight="700">Kartu Kredit</text>
+                            <circle cx="46" cy="10" r="7" fill="#ef4444" opacity="0.9"/>
+                            <text x="46" y="14" font-size="8" text-anchor="middle" fill="white" font-weight="900">!</text>
+                        </svg>
+                    </div>
+                    <div style="flex:1">
+                        <span class="prob-badge" style="background:#ea580c;color:#ffffff;">Hutang & Kewajiban</span>
+                        <p class="prob-title">Tahu Cicilannya, Tapi Tidak Tahu Totalnya</p>
+                        <p class="prob-desc">Banyak orang hafal angka cicilan bulanan, tapi tidak tahu berapa total saldo hutang, mana yang produktif atau konsumtif, dan apakah Debt Service Ratio-nya sudah melampaui batas aman.</p>
+                    </div>
+                </div>
+ 
+                <!-- Card 3: Tidak Ada Jaring Pengaman -->
+                <div class="prob-card shadow-lg shadow-amber-200/40" style="background: linear-gradient(145deg, #fffbeb 0%, #fef3c7 100%); border: 1px solid #fde68a;">
+                    <div class="prob-accent" style="background: linear-gradient(to bottom, #f59e0b, #d97706);"></div>
+                    <div class="prob-icon-box" style="background: linear-gradient(135deg, #fde68a 0%, #fcd34d 100%);">
+                        <svg viewBox="0 0 56 56" width="44" height="44" xmlns="http://www.w3.org/2000/svg" style="position:relative;z-index:1;">
+                            <!-- Shield outline broken/dashed -->
+                            <path d="M28 8 L44 14 L44 30 Q44 42 28 48 Q12 42 12 30 L12 14 Z" fill="white" opacity="0.2" stroke="white" stroke-width="2" stroke-dasharray="4 3"/>
+                            <!-- Lightning bolt inside -->
+                            <polygon points="31,14 21,28 27,28 23,42 35,24 29,24" fill="white" opacity="0.9"/>
+                            <!-- Rp 0 EF tag -->
+                            <rect x="4" y="44" width="22" height="9" rx="4" fill="white" opacity="0.88"/>
+                            <text x="15" y="51" font-size="5.5" text-anchor="middle" fill="#d97706" font-weight="800">Rp 0 EF</text>
+                        </svg>
+                    </div>
+                    <div style="flex:1">
+                        <span class="prob-badge" style="background:#d97706;color:#ffffff;">Dana Darurat & Proteksi</span>
+                        <p class="prob-title">Satu Kejadian Tak Terduga Bisa Menghapus Segalanya</p>
+                        <p class="prob-desc">Tanpa dana darurat dan proteksi yang cukup, satu kejadian seperti sakit, kehilangan pekerjaan, atau kecelakaan bisa menghabiskan tabungan yang sudah dikumpulkan bertahun-tahun.
+
+                        </p>
+                    </div>
+                </div>
+ 
+                <!-- Card 4: Tujuan Masa Depan Tanpa Sistem -->
+                <div class="prob-card shadow-lg shadow-violet-200/50" style="background: linear-gradient(145deg, #f5f3ff 0%, #ede9fe 100%); border: 1px solid #ddd6fe;">
+                    <div class="prob-accent" style="background: linear-gradient(to bottom, #8b5cf6, #7c3aed);"></div>
+                    <div class="prob-icon-box" style="background: linear-gradient(135deg, #c4b5fd 0%, #a78bfa 100%);">
+                        <svg viewBox="0 0 56 56" width="44" height="44" xmlns="http://www.w3.org/2000/svg" style="position:relative;z-index:1;">
+                            <!-- Three goal buckets at bottom, unlabeled -->
+                            <rect x="4" y="38" width="14" height="14" rx="3" fill="white" opacity="0.5"/>
+                            <rect x="21" y="38" width="14" height="14" rx="3" fill="white" opacity="0.5"/>
+                            <rect x="38" y="38" width="14" height="14" rx="3" fill="white" opacity="0.5"/>
+                            <!-- Single pile of money — all mixed, no goals -->
+                            <circle cx="28" cy="20" r="12" fill="white" opacity="0.88"/>
+                            <text x="28" y="17" font-size="5.5" text-anchor="middle" fill="#7c3aed" font-weight="700">Pensiun?</text>
+                            <text x="28" y="25" font-size="5.5" text-anchor="middle" fill="#7c3aed" font-weight="700">Rumah?</text>
+                            <!-- Confused arrows down -->
+                            <line x1="11" y1="32" x2="11" y2="38" stroke="white" stroke-width="1.5" stroke-dasharray="2 2" opacity="0.6"/>
+                            <line x1="28" y1="32" x2="28" y2="38" stroke="white" stroke-width="1.5" stroke-dasharray="2 2" opacity="0.6"/>
+                            <line x1="45" y1="32" x2="45" y2="38" stroke="white" stroke-width="1.5" stroke-dasharray="2 2" opacity="0.6"/>
+                        </svg>
+                    </div>
+                    <div style="flex:1">
+                        <span class="prob-badge" style="background:#7c3aed;color:#ffffff;">Tujuan Jangka Panjang</span>
+                        <p class="prob-title">Menabung Ada, Tapi Untuk Apa Tidak Jelas</p>
+                        <p class="prob-desc">Dana pensiun, pendidikan anak, dan rencana membeli rumah sering tercampur dalam satu rekening tanpa target yang jelas. Akibatnya, tidak ada yang benar-benar tercapai.</p>
+                    </div>
+                </div>
+ 
+            </div>
+        </div>
+    </section>
+
+<style>
+        @keyframes flyMoney1 {
+            0%, 100% { transform: translate(0, 0) rotate(0deg); opacity: 1; }
+            50% { transform: translate(12px, -14px) rotate(-15deg); opacity: 0.7; }
+        }
+        @keyframes flyMoney2 {
+            0%, 100% { transform: translate(0, 0) rotate(0deg); opacity: 1; }
+            50% { transform: translate(16px, -18px) rotate(10deg); opacity: 0.6; }
+        }
+        @keyframes flyMoney3 {
+            0%, 100% { transform: translate(0, 0) rotate(0deg); opacity: 1; }
+            50% { transform: translate(10px, -12px) rotate(20deg); opacity: 0.65; }
+        }
+        .problem-money-1 { animation: flyMoney1 2.5s ease-in-out infinite; }
+    </style>
+ 
+    <section class="py-0 bg-slate-50/50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-14">
+                <span class="text-green-600 font-bold tracking-wider text-sm uppercase bg-green-50 px-3 py-1 rounded-full">Solusi AkFina</span>
+                <h2 class="text-3xl md:text-4xl font-bold text-slate-800 mt-4 mb-4">AkFina Hadir sebagai Sistem Manajemen Keuangan</h2>
+                <p class="text-slate-500 max-w-2xl mx-auto text-lg">Lupakan spreadsheet yang rumit. Fokuslah pada gambaran besar kondisi keuangan Anda melalui satu sistem yang terstruktur, transparan, dan terukur.</p>
+            </div>
+ 
+            <!-- BENTO GRID ROW 1 -->
+            <div class="grid md:grid-cols-2 gap-5 mb-5">
+ 
+                <!-- CARD 1: Unified Dashboard — KIRI, DARK -->
+                <div class="bg-[#0f1f2e] rounded-[32px] hover-lift relative overflow-hidden" style="min-height:300px">
+    <div class="absolute top-0 right-0 w-72 h-72 bg-green-400 rounded-full mix-blend-screen filter blur-[100px] opacity-8 pointer-events-none"></div>
+    <div class="flex flex-row h-full relative z-10" style="min-height:300px">
+        
+        <div class="p-7 flex flex-col justify-center" style="flex:0 0 55%">
+            <div class="flex items-center gap-4 mb-4">
+                <div class="w-10 h-10 bg-white/10 rounded-xl flex-shrink-0 flex items-center justify-center">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#4ade80" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/>
+                    </svg>
+                </div>
+                <h3 class="font-bold text-xl text-white leading-tight">Unified Financial Dashboard</h3>
+            </div>
+            
+            <p class="text-white text-sm leading-relaxed">
+                Seluruh aset dan cashflow ditampilkan dalam satu tampilan yang mudah dipahami. Pantau kekayaan bersih keluarga dalam sekali lihat.
+            </p>
+        </div>
+
+        <div class="flex-1 relative overflow-hidden flex items-end justify-center">
+            <svg viewBox="0 0 220 310" width="220" height="310" xmlns="http://www.w3.org/2000/svg"
+                 style="position:absolute; bottom:-10px; right:10px; transform:rotate(4deg); transform-origin:bottom center; filter:drop-shadow(0 16px 40px rgba(0,0,0,0.3));">
+                <rect x="8" y="4" width="204" height="302" rx="32" fill="#1a1a2e"/>
+                <rect x="14" y="10" width="192" height="290" rx="27" fill="#0f172a"/>
+                <rect x="74" y="14" width="72" height="14" rx="7" fill="#1a1a2e"/>
+                <rect x="14" y="28" width="192" height="268" rx="4" fill="#f8fafc"/>
+                <rect x="14" y="28" width="192" height="46" rx="0" fill="#16a34a"/>
+                <rect x="14" y="58" width="192" height="16" rx="0" fill="#16a34a"/>
+                <text x="32" y="52" font-size="11" font-weight="bold" fill="white" font-family="sans-serif">AkFina</text>
+                <text x="32" y="66" font-size="7" fill="rgba(255,255,255,0.7)" font-family="sans-serif">Selamat pagi, Budi</text>
+                <rect x="22" y="80" width="176" height="52" rx="10" fill="white" filter="url(#sh)"/>
+                <defs><filter id="sh"><feDropShadow dx="0" dy="2" stdDeviation="4" flood-color="#000" flood-opacity="0.06"/></filter></defs>
+                <text x="34" y="95" font-size="7" fill="#94a3b8" font-family="sans-serif">Kekayaan Bersih</text>
+                <text x="34" y="109" font-size="13" font-weight="bold" fill="#1e293b" font-family="sans-serif">Rp 485.200.000</text>
+                <rect x="130" y="100" width="56" height="14" rx="7" fill="#dcfce7"/>
+                <text x="158" y="110" font-size="7" fill="#16a34a" font-weight="bold" text-anchor="middle" font-family="sans-serif">↑ +8,2%</text>
+                <rect x="22" y="140" width="54" height="36" rx="8" fill="#f0fdf4"/>
+                <text x="49" y="154" font-size="6.5" fill="#86efac" text-anchor="middle" font-family="sans-serif">Aset</text>
+                <text x="49" y="167" font-size="8" font-weight="bold" fill="#16a34a" text-anchor="middle" font-family="sans-serif">610 Jt</text>
+                <rect x="83" y="140" width="54" height="36" rx="8" fill="#fff1f2"/>
+                <text x="110" y="154" font-size="6.5" fill="#fca5a5" text-anchor="middle" font-family="sans-serif">Liabilitas</text>
+                <text x="110" y="167" font-size="8" font-weight="bold" fill="#ef4444" text-anchor="middle" font-family="sans-serif">124 Jt</text>
+                <rect x="144" y="140" width="54" height="36" rx="8" fill="#eff6ff"/>
+                <text x="171" y="154" font-size="6.5" fill="#93c5fd" text-anchor="middle" font-family="sans-serif">Cashflow</text>
+                <text x="171" y="167" font-size="8" font-weight="bold" fill="#3b82f6" text-anchor="middle" font-family="sans-serif">Surplus</text>
+                <text x="32" y="196" font-size="7" font-weight="bold" fill="#94a3b8" font-family="sans-serif">RINGKASAN 6 BULAN</text>
+                <rect x="32" y="218" width="14" height="30" rx="3" fill="#bbf7d0"/>
+                <rect x="52" y="210" width="14" height="38" rx="3" fill="#86efac"/>
+                <rect x="72" y="204" width="14" height="44" rx="3" fill="#4ade80"/>
+                <rect x="92" y="197" width="14" height="51" rx="3" fill="#22c55e"/>
+                <rect x="112" y="191" width="14" height="57" rx="3" fill="#16a34a"/>
+                <rect x="132" y="184" width="14" height="64" rx="3" fill="#15803d"/>
+                <rect x="14" y="272" width="192" height="24" rx="0" fill="white"/>
+                <line x1="14" y1="272" x2="206" y2="272" stroke="#f1f5f9" stroke-width="1"/>
+                <circle cx="50" cy="283" r="5" fill="#dcfce7"/>
+                <circle cx="83" cy="283" r="5" fill="#f8fafc"/>
+                <circle cx="116" cy="283" r="5" fill="#f8fafc"/>
+                <circle cx="149" cy="283" r="5" fill="#f8fafc"/>
+                <circle cx="182" cy="283" r="5" fill="#f8fafc"/>
+                <circle cx="50" cy="283" r="2" fill="#16a34a"/>
+                <circle cx="83" cy="283" r="2" fill="#cbd5e1"/>
+                <circle cx="116" cy="283" r="2" fill="#cbd5e1"/>
+                <circle cx="149" cy="283" r="2" fill="#cbd5e1"/>
+                <circle cx="182" cy="283" r="2" fill="#cbd5e1"/>
+            </svg>
+        </div>
+    </div>
+</div>
+ 
+                <!-- CARD 2: Asset Snapshot — KANAN, LIGHT -->
+                <div class="bg-[#f0fdf4] rounded-[32px] hover-lift border border-green-100 relative overflow-hidden flex flex-col" style="min-height:300px">
+                    <div class="absolute top-0 right-0 w-48 h-48 bg-emerald-200 rounded-full mix-blend-multiply filter blur-[80px] opacity-50 pointer-events-none"></div>
+                    <div class="p-7 pb-4 relative z-10">
+                        <div class="w-9 h-9 bg-white rounded-xl shadow-sm flex items-center justify-center mb-4">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#16a34a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></svg>
+                        </div>
+                        <h3 class="font-bold text-xl mb-2 text-slate-800">Asset Snapshot</h3>
+                        <p class="text-slate-500 text-sm leading-relaxed">Konsolidasi seluruh aset dalam satu tampilan — dari aset likuid hingga properti. Lihat Net Worth dan rasio likuiditas secara otomatis.</p>
+                    </div>
+                    <div class="flex-grow flex items-end px-6 pb-6 relative z-10">
+                        <div class="w-full space-y-2">
+                            <div class="flex items-center justify-between rounded-xl px-4 py-3 bg-white shadow-sm border border-green-100">
+                                <div class="flex items-center gap-3">
+                                    <div class="w-8 h-8 rounded-lg bg-emerald-100 flex items-center justify-center">
+                                        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#16a34a" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="20" height="14" rx="2"/><line x1="2" y1="10" x2="22" y2="10"/></svg>
+                                    </div>
+                                    <div>
+                                        <p class="text-[12px] font-semibold text-slate-700">Aset Likuid</p>
+                                        <p class="text-[10px] text-slate-400">Tabungan, Deposito, e-Wallet</p>
+                                    </div>
+                                </div>
+                                <div class="text-right">
+                                    <p class="text-[12px] font-bold text-slate-800">Rp 120 Jt</p>
+                                    <p class="text-[10px] text-emerald-600">24,7%</p>
+                                </div>
+                            </div>
+                            <div class="flex items-center justify-between rounded-xl px-4 py-3 bg-white shadow-sm border border-amber-100">
+                                <div class="flex items-center gap-3">
+                                    <div class="w-8 h-8 rounded-lg bg-amber-50 flex items-center justify-center">
+                                        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#d97706" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+                                    </div>
+                                    <div>
+                                        <p class="text-[12px] font-semibold text-slate-700">Aset Semi-Likuid</p>
+                                        <p class="text-[10px] text-slate-400">Reksadana, Emas, Obligasi</p>
+                                    </div>
+                                </div>
+                                <div class="text-right">
+                                    <p class="text-[12px] font-bold text-slate-800">Rp 185 Jt</p>
+                                    <p class="text-[10px] text-amber-600">38,1%</p>
+                                </div>
+                            </div>
+                            <div class="flex items-center justify-between rounded-xl px-4 py-3 bg-white shadow-sm border border-slate-200">
+                                <div class="flex items-center gap-3">
+                                    <div class="w-8 h-8 rounded-lg bg-slate-100 flex items-center justify-center">
+                                        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#64748b" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+                                    </div>
+                                    <div>
+                                        <p class="text-[12px] font-semibold text-slate-700">Aset Tidak Likuid</p>
+                                        <p class="text-[10px] text-slate-400">Properti, Kendaraan</p>
+                                    </div>
+                                </div>
+                                <div class="text-right">
+                                    <p class="text-[12px] font-bold text-slate-800">Rp 180 Jt</p>
+                                    <p class="text-[10px] text-slate-500">37,1%</p>
+                                </div>
+                            </div>
+                            <div class="flex items-center justify-between pt-3 px-1">
+                                <div>
+                                    <p class="text-[10px] text-slate-500 mb-0.5">Total Net Worth</p>
+                                    <p class="text-[15px] font-extrabold text-slate-800">Rp 485 Jt</p>
+                                </div>
+                                <div class="text-right">
+                                    <p class="text-[10px] text-slate-500 mb-0.5">Rasio Likuiditas</p>
+                                    <div class="flex items-center gap-1.5 justify-end">
+                                        <div class="w-2 h-2 rounded-full bg-emerald-500"></div>
+                                        <p class="text-[12px] font-bold text-emerald-600">Sehat — 3,2×</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+ 
+ 
+ 
+ 
+            <!-- BENTO GRID ROW 2 -->
+            <div class="grid md:grid-cols-3 gap-5">
+                <!-- CARD 3: Goal-Based Planning -->
+                <div class="bg-[#f0f9ff] rounded-[32px] hover-lift border border-blue-100 relative overflow-hidden flex flex-col" style="min-height:260px">
+                    <div class="p-6 pb-3">
+                        <div class="w-9 h-9 bg-white rounded-xl shadow-sm flex items-center justify-center mb-4">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#3b82f6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg>
+                        </div>
+                        <h3 class="font-bold text-lg mb-1.5 text-slate-800">Goal-Based Financial Planning</h3>
+                        <p class="text-slate-500 text-xs leading-relaxed">Buat target keuangan seperti dana pendidikan, pensiun, atau darurat dengan kalkulasi cerdas.</p>
+                    </div>
+                    <div class="flex-grow flex items-end px-6 pb-0">
+                        <div class="w-full bg-white rounded-t-2xl shadow-sm border border-slate-100 p-3.5" style="max-height:130px; overflow:hidden">
+                            <p class="text-[9px] font-bold text-slate-400 uppercase tracking-wider mb-3">Target Aktif</p>
+                            <div class="space-y-2.5">
+                                <div>
+                                    <div class="flex justify-between mb-1">
+                                        <span class="text-[10px] font-semibold text-slate-700">Dana Pendidikan</span>
+                                        <span class="text-[10px] font-bold text-blue-600">62%</span>
+                                    </div>
+                                    <div class="h-1.5 bg-slate-100 rounded-full overflow-hidden">
+                                        <div class="h-full bg-blue-500 rounded-full" style="width:62%"></div>
+                                    </div>
+                                </div>
+                                <div>
+                                    <div class="flex justify-between mb-1">
+                                        <span class="text-[10px] font-semibold text-slate-700">Dana Pensiun</span>
+                                        <span class="text-[10px] font-bold text-purple-600">18%</span>
+                                    </div>
+                                    <div class="h-1.5 bg-slate-100 rounded-full overflow-hidden">
+                                        <div class="h-full bg-purple-500 rounded-full" style="width:18%"></div>
+                                    </div>
+                                </div>
+                                <div>
+                                    <div class="flex justify-between mb-1">
+                                        <span class="text-[10px] font-semibold text-slate-700">Dana Darurat</span>
+                                        <span class="text-[10px] font-bold text-green-600">100%</span>
+                                    </div>
+                                    <div class="h-1.5 bg-slate-100 rounded-full overflow-hidden">
+                                        <div class="h-full bg-green-500 rounded-full" style="width:100%"></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- CARD 4: Cashflow Monitoring -->
+                <div class="bg-[#fff8f1] rounded-[32px] hover-lift border border-orange-100 relative overflow-hidden flex flex-col" style="min-height:260px">
+                    <div class="p-6 pb-3">
+                        <div class="w-9 h-9 bg-white rounded-xl shadow-sm flex items-center justify-center mb-4">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#f97316" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+                        </div>
+                        <h3 class="font-bold text-lg mb-1.5 text-slate-800">Cashflow Monitoring</h3>
+                        <p class="text-slate-500 text-xs leading-relaxed">Pantau pemasukan dan pengeluaran untuk menjaga kesehatan finansial Anda secara real-time.</p>
+                    </div>
+                    <div class="flex-grow flex items-end px-6 pb-0">
+                        <div class="w-full bg-white rounded-t-2xl shadow-sm border border-slate-100 p-3.5" style="max-height:130px; overflow:hidden">
+                            <div class="flex items-center gap-2 mb-3">
+                                <div class="w-5 h-5 rounded-full bg-green-100 flex items-center justify-center">
+                                    <svg width="10" height="10" viewBox="0 0 10 10"><path d="M5 8V2M2 5l3-3 3 3" stroke="#16a34a" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg>
+                                </div>
+                                <span class="text-[10px] font-bold text-slate-500 uppercase tracking-wider">STATUS CASHFLOW</span>
+                            </div>
+                            <p class="text-lg font-extrabold text-green-600 mb-0.5">✅ SURPLUS</p>
+                            <p class="text-[11px] text-slate-400 mb-3">Sisa Dana: <span class="font-semibold text-slate-700">Rp 5.800.000</span></p>
+                            <div class="flex gap-2">
+                                <div class="flex-1 bg-green-50 rounded-lg p-2 text-center">
+                                    <p class="text-[9px] text-green-600">Masuk</p>
+                                    <p class="text-[10px] font-bold text-green-700">15,0 Jt</p>
+                                </div>
+                                <div class="flex-1 bg-red-50 rounded-lg p-2 text-center">
+                                    <p class="text-[9px] text-red-500">Keluar</p>
+                                    <p class="text-[10px] font-bold text-red-600">9,2 Jt</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- CARD 5: AkFina Insight — dark accent -->
+                <div class="bg-[#0d1f13] rounded-[32px] hover-lift relative overflow-hidden flex flex-col" style="min-height:260px">
+                    <div class="absolute top-0 right-0 w-40 h-40 bg-green-400 rounded-full mix-blend-screen filter blur-[70px] opacity-15 pointer-events-none"></div>
+                    <div class="p-6 pb-3 relative z-10">
+                        <div class="w-9 h-9 bg-green-900/60 rounded-xl flex items-center justify-center mb-4">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#4ade80" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a7 7 0 0 1 7 7c0 3-1.8 5.4-4.5 6.5V18H9.5v-2.5C6.8 14.4 5 12 5 9a7 7 0 0 1 7-7z"/><path d="M9.5 22h5"/></svg>
+                        </div>
+                        <h3 class="font-bold text-lg mb-1.5 text-white">AkFina Insight</h3>
+                        <p class="text-green-200/60 text-xs leading-relaxed">Analisis keuangan otomatis dan mendalam untuk membantu Anda memahami kondisi finansial dengan lebih jelas.</p>
+                    </div>
+                    <div class="flex-grow flex items-end px-6 pb-0 relative z-10">
+                        <div class="w-full rounded-t-2xl border border-green-900/50 p-3.5" style="background:rgba(255,255,255,0.06); max-height:145px; overflow:hidden">
+                            <div class="flex items-center gap-2 mb-2">
+                                <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="#4ade80" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a7 7 0 0 1 7 7c0 3-1.8 5.4-4.5 6.5V18H9.5v-2.5C6.8 14.4 5 12 5 9a7 7 0 0 1 7-7z"/></svg>
+                                <span class="text-[9px] font-bold text-green-400 uppercase tracking-wider">AkFina Insight</span>
+                            </div>
+                            <p class="text-[10px] text-slate-300 leading-relaxed mb-3">Waspada, beban biaya wajib Anda sangat tinggi. Evaluasi kembali pos pengeluaran dan cari peluang efisiensi.</p>
+                            <div class="flex gap-2">
+                                <div class="bg-green-500/20 rounded-full px-2 py-1">
+                                    <span class="text-[9px] text-green-400 font-semibold">Wajib: 68%</span>
+                                </div>
+                                <div class="bg-blue-500/20 rounded-full px-2 py-1">
+                                    <span class="text-[9px] text-blue-400 font-semibold">Pilihan: 13%</span>
+                                </div>
+                                <div class="bg-amber-500/20 rounded-full px-2 py-1">
+                                    <span class="text-[9px] text-amber-400 font-semibold">Alokasi: 19%</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =============================================
+         CARA KERJA AKFINA — Single dark card kiri + phone kanan
+         ============================================= -->
+    <style>
+        .ck-section { background: #f8fafc; }
+
+        /* Step items inside dark card */
+        .ck-step-item {
+            display: flex;
+            gap: 16px;
+            cursor: pointer;
+            padding: 14px 16px;
+            border-radius: 14px;
+            transition: background 0.25s ease;
+            border: 1px solid transparent;
+        }
+        .ck-step-item:hover { background: rgba(255,255,255,0.05); }
+        .ck-step-item.active {
+            background: rgba(255,255,255,0.08);
+            border-color: rgba(22,163,74,0.35);
+        }
+
+        .ck-num-circle {
+            width: 40px;
+            height: 40px;
+            min-width: 40px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 14px;
+            font-weight: 800;
+            border: 2px solid rgba(255,255,255,0.15);
+            color: rgba(255,255,255,0.35);
+            transition: all 0.35s ease;
+            flex-shrink: 0;
+        }
+        .ck-step-item.active .ck-num-circle {
+            background: transparent;
+            border: 2.5px solid #16a34a;
+            color: #ffffff;
+            box-shadow: 0 0 0 4px rgba(22,163,74,0.18);
+        }
+
+        .ck-step-title {
+            font-size: 15px;
+            font-weight: 700;
+            color: rgba(255,255,255,0.4);
+            line-height: 1.4;
+            transition: color 0.3s ease;
+            margin-bottom: 0;
+        }
+        .ck-step-item.active .ck-step-title { color: #ffffff; }
+
+        .ck-step-desc {
+            font-size: 13px;
+            line-height: 1.7;
+            max-height: 0;
+            overflow: hidden;
+            opacity: 0;
+            transition: max-height 0.45s ease, opacity 0.35s ease, margin-top 0.3s ease;
+            margin-top: 0;
+            color: rgb(255, 255, 255);
+        }
+        .ck-step-item.active .ck-step-desc {
+            max-height: 120px;
+            opacity: 1;
+            margin-top: 8px;
+        }
+
+    </style>
+
+    <section id="cara-kerja" class="ck-section py-16 mt-12 rounded-[40px] mx-4 sm:mx-8 relative overflow-hidden border border-slate-200">
+        <!-- Background decoration -->
+        <div class="absolute top-0 right-0 w-96 h-96 bg-green-100 rounded-full filter blur-[120px] opacity-60 pointer-events-none"></div>
+        <div class="absolute bottom-0 left-0 w-72 h-72 bg-emerald-50 rounded-full filter blur-[100px] opacity-80 pointer-events-none"></div>
+
+        <div class="max-w-7xl mx-auto px-6 lg:px-10 relative z-10">
+
+            <!-- Header -->
+            <div class="mb-10 text-center">
+                <span class="inline-block text-green-600 text-xs font-bold tracking-[0.2em] uppercase bg-green-50 px-3 py-1 rounded-full mb-4">Cara Kerja</span>
+                <h2 class="text-3xl md:text-4xl font-bold text-slate-800 mt-4 mb-4">Proses Terarah dari Pengaturan Awal hingga Laporan Akhir.</h2>
+                <p class="text-slate-500 text-base max-w-xl mx-auto">Seluruh tahapan dirancang secara intuitif agar Anda dapat mengelola data dengan mudah tanpa kendala teknis</p>
+
+            </div>
+
+            <!-- Dark card LEFT, phone mockup RIGHT — sesuai referensi gambar 2 -->
+            <div class="grid lg:grid-cols-2 gap-10 items-start">
+
+                <!-- LEFT: Single dark card berisi semua 4 langkah — persis seperti referensi -->
+                <div class="relative">
+                    <div class="bg-[#0f1f2e] rounded-[28px] p-7 relative overflow-hidden shadow-2xl shadow-slate-900/30">
+                        <!-- Subtle glow decorations -->
+                        <div class="absolute top-0 right-0 w-56 h-56 bg-green-500 rounded-full mix-blend-screen filter blur-[90px] opacity-8 pointer-events-none"></div>
+                        <div class="absolute bottom-0 left-0 w-40 h-40 bg-teal-400 rounded-full mix-blend-screen filter blur-[70px] opacity-6 pointer-events-none"></div>
+
+                        <!-- Card title -->
+                        <h3 class="text-white font-extrabold text-2xl mb-8">Cara Kerja AkFina</h3>
+
+                        <!-- Step 1 -->
+                        <div class="ck-step-item active" onclick="ckGoTo(0)" id="ck-s0">
+                            <div class="ck-num-circle">1</div>
+                            <div style="flex:1">
+                                <p class="ck-step-title">Registrasi & Isi Profil Singkat</p>
+                                <p class="ck-step-desc">Buat akun dan lengkapi profil finansial Anda hanya dalam beberapa menit. AkFina menganalisis status pernikahan, pekerjaan, dan tanggungan Anda untuk memetakan fase hidup secara otomatis. Nikmati pengalaman finansial yang dipersonalisasi khusus untuk kebutuhan Anda.</p>
+                            </div>
+                        </div>
+
+                        <!-- Connector 1→2 -->
+                        <div style="display:flex;padding-left:19px;height:28px;">
+                            <div style="width:2px;background:rgba(255,255,255,0.1);border-left:2px dashed rgba(255,255,255,0.15);"></div>
+                        </div>
+
+                        <!-- Step 2 -->
+                        <div class="ck-step-item" onclick="ckGoTo(1)" id="ck-s1">
+                            <div class="ck-num-circle">2</div>
+                            <div style="flex:1">
+                                <p class="ck-step-title">Onboarding Intuitif, Dipandu Langkah demi Langkah</p>
+                                <p class="ck-step-desc">AkFina memandu Anda mencatat penghasilan, pengeluaran, aset, hingga kewajiban secara terstruktur. Tanpa formulir yang membingungkan, setiap tahapan dilengkapi panduan konteks yang relevan.</p>
+                            </div>
+                        </div>
+
+                        <!-- Connector 2→3 -->
+                        <div style="display:flex;padding-left:19px;height:28px;">
+                            <div style="width:2px;background:rgba(255,255,255,0.1);border-left:2px dashed rgba(255,255,255,0.15);"></div>
+                        </div>
+
+                        <!-- Step 3 -->
+                        <div class="ck-step-item" onclick="ckGoTo(2)" id="ck-s2">
+                            <div class="ck-num-circle">3</div>
+                            <div style="flex:1">
+                                <p class="ck-step-title">Evaluasi Bulanan, Cukup Sekali Selesai</p>
+                                <p class="ck-step-desc">Lupakan kerumitan mencatat pengeluaran receh setiap hari. Cukup luangkan waktu sebulan sekali untuk mengisi 8 modul terintegrasi. Dari urusan arus kas hingga proteksi dan investasi. Anda cukup melihat seberapa dekat Anda dengan target, dan seberapa sehat kondisi keuangan Anda bulan ini.</p>
+                            </div>
+                        </div>
+
+                        <!-- Connector 3→4 -->
+                        <div style="display:flex;padding-left:19px;height:28px;">
+                            <div style="width:2px;background:rgba(255,255,255,0.1);border-left:2px dashed rgba(255,255,255,0.15);"></div>
+                        </div>
+
+                        <!-- Step 4 -->
+                        <div class="ck-step-item" onclick="ckGoTo(3)" id="ck-s3">
+                            <div class="ck-num-circle">4</div>
+                            <div style="flex:1">
+                                <p class="ck-step-title">Pahami Kondisi Keuangan Anda dengan Sekali Lihat</p>
+                                <p class="ck-step-desc">Tak perlu menjadi ahli finansial untuk mengerti angka-angka Anda. AkFina menyajikan laporan kesehatan keuangan yang intuitif, lengkap dengan rekomendasi langkah selanjutnya yang paling relevan. Fokuslah pada tujuan hidup Anda, biar kami yang mengurus kalkulasi dan analisisnya.</p>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+                <div class="relative flex justify-center lg:justify-end" style="position:sticky;top:100px;">
+                    <div class="absolute w-72 h-72 rounded-full bg-green-200 opacity-20 blur-[80px] pointer-events-none"></div>
+                    <div class="relative" style="width:268px">
+                        <div class="relative bg-[#111] rounded-[48px] shadow-[0_24px_60px_rgba(0,0,0,0.15)] border border-slate-200" style="padding:10px">
+                            <div class="absolute left-[-3px] top-[88px] w-[3px] h-7 bg-[#222] rounded-l-full"></div>
+                            <div class="absolute left-[-3px] top-[124px] w-[3px] h-10 bg-[#222] rounded-l-full"></div>
+                            <div class="absolute left-[-3px] top-[170px] w-[3px] h-10 bg-[#222] rounded-l-full"></div>
+                            <div class="absolute right-[-3px] top-[130px] w-[3px] h-14 bg-[#222] rounded-r-full"></div>
+                            <div class="rounded-[40px] overflow-hidden bg-white" style="height:560px;position:relative;">
+                                <div class="absolute top-3 left-1/2 -translate-x-1/2 z-20 bg-black rounded-full" style="width:100px;height:30px;"></div>
+                                <div class="absolute top-0 left-0 right-0 h-12 flex items-start justify-between px-5 pt-3 z-10">
+                                    <span style="font-size:10px;font-weight:700;color:#111;">9:41</span>
+                                    <div style="display:flex;gap:4px;align-items:center;margin-top:2px;">
+                                        <svg width="14" height="10" viewBox="0 0 14 10"><rect x="0" y="3" width="3" height="7" rx="1" fill="#111"/><rect x="4" y="2" width="3" height="8" rx="1" fill="#111"/><rect x="8" y="0" width="3" height="10" rx="1" fill="#111"/><rect x="11" y="4" width="2" height="6" rx="1" fill="#ccc"/></svg>
+                                        <svg width="20" height="10" viewBox="0 0 20 10"><rect x="0" y="1" width="17" height="8" rx="2" stroke="#111" stroke-width="1.2" fill="none"/><rect x="17.5" y="3" width="2" height="4" rx="1" fill="#111"/><rect x="1.5" y="2.5" width="12" height="5" rx="1" fill="#111"/></svg>
+                                    </div>
+                                </div>
+                                <div style="position:absolute;inset:0;overflow:hidden;">
+ 
+                                    <!-- Slide 0 -->
+                                    <div class="ck-phone-screen" data-screen="0" style="position:absolute;inset:0;background:#f8fafc;">
+                                        <div style="background:linear-gradient(135deg,#15803d,#16a34a);padding:48px 16px 20px;">
+                                            <p style="color:rgba(255,255,255,0.65);font-size:10px;margin-bottom:2px;">Selamat datang 👋</p>
+                                            <p style="color:white;font-weight:800;font-size:17px;">Setup Profil Keuangan</p>
+                                        </div>
+                                        <div style="padding:16px;display:flex;flex-direction:column;gap:10px;">
+                                            <p style="font-size:9px;color:#94a3b8;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;">Data Pribadi</p>
+                                            <div style="background:white;border-radius:12px;padding:11px 13px;border:1px solid #e2e8f0;display:flex;align-items:center;gap:10px;">
+                                                <div style="width:30px;height:30px;border-radius:50%;background:#dcfce7;display:flex;align-items:center;justify-content:center;font-size:14px;">👨</div>
+                                                <div><p style="font-size:9px;color:#94a3b8;">Nama</p><p style="font-size:12px;font-weight:700;color:#1e293b;">Budi Santoso</p></div>
+                                                <div style="margin-left:auto;background:#f0fdf4;border-radius:8px;padding:3px 7px;"><p style="font-size:9px;color:#16a34a;font-weight:700;">🏠 Keluarga Muda</p></div>
+                                            </div>
+                                            <p style="font-size:9px;color:#94a3b8;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;">Cashflow Bulanan</p>
+                                            <div style="background:white;border-radius:12px;padding:11px 13px;border:1px solid #e2e8f0;">
+                                                <div style="display:flex;justify-content:space-between;margin-bottom:8px;"><span style="font-size:10px;color:#64748b;">Pemasukan</span><span style="font-size:10px;font-weight:700;color:#16a34a;">+ Rp 15.000.000</span></div>
+                                                <div style="display:flex;justify-content:space-between;margin-bottom:8px;"><span style="font-size:10px;color:#64748b;">Pengeluaran</span><span style="font-size:10px;font-weight:700;color:#ef4444;">- Rp 9.200.000</span></div>
+                                                <div style="height:1px;background:#f1f5f9;margin-bottom:8px;"></div>
+                                                <div style="display:flex;justify-content:space-between;"><span style="font-size:10px;font-weight:700;color:#1e293b;">Surplus</span><span style="font-size:10px;font-weight:700;color:#3b82f6;">Rp 5.800.000</span></div>
+                                            </div>
+                                            <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;">
+                                                <div style="background:#f0fdf4;border-radius:12px;padding:10px;border:1px solid #bbf7d0;"><p style="font-size:8px;color:#86efac;">Tabungan</p><p style="font-size:11px;font-weight:800;color:#15803d;">Rp 3,5 Jt</p></div>
+                                                <div style="background:#eff6ff;border-radius:12px;padding:10px;border:1px solid #bfdbfe;"><p style="font-size:8px;color:#93c5fd;">Investasi</p><p style="font-size:11px;font-weight:800;color:#1d4ed8;">Rp 2,3 Jt</p></div>
+                                            </div>
+                                            <button style="width:100%;background:linear-gradient(135deg,#15803d,#22c55e);color:white;font-size:11px;font-weight:700;padding:12px;border-radius:12px;border:none;">Simpan &amp; Lanjutkan →</button>
+                                        </div>
+                                    </div>
+ 
+                                    <!-- Slide 1 -->
+                                    <div class="ck-phone-screen" data-screen="1" style="position:absolute;inset:0;background:#f8fafc;opacity:0;transform:translateX(100%);">
+                                        <div style="background:linear-gradient(135deg,#14532d,#166534);padding:48px 16px 20px;">
+                                            <p style="color:rgba(255,255,255,0.6);font-size:10px;margin-bottom:2px;">Financial Checklist</p>
+                                            <p style="color:white;font-weight:800;font-size:17px;">Setup Keuangan Anda</p>
+                                        </div>
+                                        <div style="padding:14px;display:flex;flex-direction:column;gap:9px;">
+                                            <div style="display:flex;justify-content:space-between;align-items:center;">
+                                                <p style="font-size:9px;color:#94a3b8;font-weight:700;text-transform:uppercase;letter-spacing:0.08em;">Progress</p>
+                                                <p style="font-size:9px;font-weight:700;color:#16a34a;">3 / 8 Selesai</p>
+                                            </div>
+                                            <div style="height:6px;background:#e2e8f0;border-radius:3px;overflow:hidden;">
+                                                <div style="height:100%;width:37%;background:linear-gradient(90deg,#16a34a,#4ade80);border-radius:3px;"></div>
+                                            </div>
+                                            <div style="background:white;border-radius:12px;overflow:hidden;border:1px solid #e2e8f0;">
+                                                <div style="display:flex;align-items:center;gap:10px;padding:10px 12px;border-bottom:1px solid #f1f5f9;">
+                                                    <div style="width:22px;height:22px;min-width:22px;border-radius:50%;background:#dcfce7;display:flex;align-items:center;justify-content:center;font-size:10px;">✓</div>
+                                                    <p style="font-size:10px;font-weight:600;color:#1e293b;">Profil &amp; Life Stage</p>
+                                                    <span style="margin-left:auto;font-size:8px;color:#16a34a;font-weight:700;">Selesai</span>
+                                                </div>
+                                                <div style="display:flex;align-items:center;gap:10px;padding:10px 12px;border-bottom:1px solid #f1f5f9;">
+                                                    <div style="width:22px;height:22px;min-width:22px;border-radius:50%;background:#dcfce7;display:flex;align-items:center;justify-content:center;font-size:10px;">✓</div>
+                                                    <p style="font-size:10px;font-weight:600;color:#1e293b;">Arus Keuangan</p>
+                                                    <span style="margin-left:auto;font-size:8px;color:#16a34a;font-weight:700;">Selesai</span>
+                                                </div>
+                                                <div style="display:flex;align-items:center;gap:10px;padding:10px 12px;border-bottom:1px solid #f1f5f9;">
+                                                    <div style="width:22px;height:22px;min-width:22px;border-radius:50%;background:#dcfce7;display:flex;align-items:center;justify-content:center;font-size:10px;">✓</div>
+                                                    <p style="font-size:10px;font-weight:600;color:#1e293b;">Hutang &amp; Kewajiban</p>
+                                                    <span style="margin-left:auto;font-size:8px;color:#16a34a;font-weight:700;">Selesai</span>
+                                                </div>
+                                                <div style="display:flex;align-items:center;gap:10px;padding:10px 12px;border-bottom:1px solid #f1f5f9;background:#fffbeb;">
+                                                    <div style="width:22px;height:22px;min-width:22px;border-radius:50%;background:#fef3c7;border:1.5px solid #fbbf24;display:flex;align-items:center;justify-content:center;font-size:9px;color:#f59e0b;font-weight:800;">4</div>
+                                                    <p style="font-size:10px;font-weight:700;color:#92400e;">Aset &amp; Investasi</p>
+                                                    <span style="margin-left:auto;font-size:8px;color:#f59e0b;font-weight:700;">Selanjutnya →</span>
+                                                </div>
+                                                <div style="display:flex;align-items:center;gap:10px;padding:10px 12px;border-bottom:1px solid #f1f5f9;">
+                                                    <div style="width:22px;height:22px;min-width:22px;border-radius:50%;background:#f1f5f9;border:1.5px solid #cbd5e1;display:flex;align-items:center;justify-content:center;font-size:9px;color:#94a3b8;font-weight:700;">5</div>
+                                                    <p style="font-size:10px;color:#94a3b8;">Budget Planning</p>
+                                                </div>
+                                                <div style="display:flex;align-items:center;gap:10px;padding:10px 12px;border-bottom:1px solid #f1f5f9;">
+                                                    <div style="width:22px;height:22px;min-width:22px;border-radius:50%;background:#f1f5f9;border:1.5px solid #cbd5e1;display:flex;align-items:center;justify-content:center;font-size:9px;color:#94a3b8;font-weight:700;">6</div>
+                                                    <p style="font-size:10px;color:#94a3b8;">Dana Darurat</p>
+                                                </div>
+                                                <div style="display:flex;align-items:center;gap:10px;padding:10px 12px;border-bottom:1px solid #f1f5f9;">
+                                                    <div style="width:22px;height:22px;min-width:22px;border-radius:50%;background:#f1f5f9;border:1.5px solid #cbd5e1;display:flex;align-items:center;justify-content:center;font-size:9px;color:#94a3b8;font-weight:700;">7</div>
+                                                    <p style="font-size:10px;color:#94a3b8;">Asuransi & Proteksi</p>
+                                                </div>
+                                                <div style="display:flex;align-items:center;gap:10px;padding:10px 12px;">
+                                                    <div style="width:22px;height:22px;min-width:22px;border-radius:50%;background:#f1f5f9;border:1.5px solid #cbd5e1;display:flex;align-items:center;justify-content:center;font-size:9px;color:#94a3b8;font-weight:700;">8</div>
+                                                    <p style="font-size:10px;color:#94a3b8;">Dana Jangka Panjang</p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+ 
+                                    <!-- Slide 2 -->
+                                    <div class="ck-phone-screen" data-screen="2" style="position:absolute;inset:0;background:#f8fafc;opacity:0;transform:translateX(100%);">
+                                        <div style="background:linear-gradient(135deg,#1e3a8a,#2563eb);padding:48px 16px 20px;">
+                                            <p style="color:rgba(255,255,255,0.6);font-size:10px;margin-bottom:2px;">Update Maret 2026</p>
+                                            <p style="color:white;font-weight:800;font-size:17px;">Ringkasan Bulanan</p>
+                                        </div>
+                                        <div style="padding:14px;display:flex;flex-direction:column;gap:10px;">
+                                            <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:7px;">
+                                                <div style="background:white;border-radius:10px;padding:9px 6px;text-align:center;border:1px solid #e2e8f0;"><p style="font-size:8px;color:#94a3b8;">DSR</p><p style="font-size:13px;font-weight:800;color:#16a34a;">32%</p><p style="font-size:7px;color:#86efac;">✓ Sehat</p></div>
+                                                <div style="background:white;border-radius:10px;padding:9px 6px;text-align:center;border:1px solid #e2e8f0;"><p style="font-size:8px;color:#94a3b8;">Saving</p><p style="font-size:13px;font-weight:800;color:#3b82f6;">38%</p><p style="font-size:7px;color:#60a5fa;">✓ Baik</p></div>
+                                                <div style="background:white;border-radius:10px;padding:9px 6px;text-align:center;border:1px solid #e2e8f0;"><p style="font-size:8px;color:#94a3b8;">EF Level</p><p style="font-size:13px;font-weight:800;color:#f59e0b;">L1</p><p style="font-size:7px;color:#fbbf24;">3 bulan</p></div>
+                                            </div>
+                                            <div style="background:white;border-radius:12px;padding:11px 13px;border:1px solid #e2e8f0;">
+                                                <p style="font-size:9px;color:#94a3b8;font-weight:700;margin-bottom:8px;">CASHFLOW MARET 2026</p>
+                                                <div style="display:flex;justify-content:space-between;margin-bottom:6px;"><span style="font-size:10px;color:#64748b;">Pemasukan</span><span style="font-size:10px;font-weight:700;color:#16a34a;">+ Rp 15,0 Jt</span></div>
+                                                <div style="display:flex;justify-content:space-between;margin-bottom:6px;"><span style="font-size:10px;color:#64748b;">Pengeluaran</span><span style="font-size:10px;font-weight:700;color:#ef4444;">- Rp 9,2 Jt</span></div>
+                                                <div style="height:1px;background:#f1f5f9;margin-bottom:6px;"></div>
+                                                <div style="display:flex;justify-content:space-between;"><span style="font-size:10px;font-weight:700;color:#1e293b;">Surplus</span><span style="font-size:10px;font-weight:700;color:#3b82f6;">Rp 5,8 Jt</span></div>
+                                            </div>
+                                            <div style="background:#eff6ff;border-radius:12px;padding:10px 12px;border:1px solid #bfdbfe;">
+                                                <p style="font-size:9px;font-weight:700;color:#1d4ed8;margin-bottom:3px;">📊 Kekayaan Bersih</p>
+                                                <p style="font-size:18px;font-weight:900;color:#1e40af;">Rp 485.200.000</p>
+                                                <p style="font-size:9px;color:#3b82f6;margin-top:2px;">↑ +8,2% dari bulan lalu</p>
+                                            </div>
+                                            <svg viewBox="0 0 230 50" style="width:100%" fill="none">
+                                                <defs><linearGradient id="ckg2" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#3b82f6" stop-opacity=".15"/><stop offset="100%" stop-color="#3b82f6" stop-opacity="0"/></linearGradient></defs>
+                                                <polygon points="0,45 45,40 90,32 130,22 175,13 230,4 230,50 0,50" fill="url(#ckg2)"/>
+                                                <polyline points="0,45 45,40 90,32 130,22 175,13 230,4" stroke="#3b82f6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                                <circle cx="230" cy="4" r="3.5" fill="#3b82f6" stroke="white" stroke-width="1.5"/>
+                                            </svg>
+                                            <!-- Aset Breakdown -->
+                                            <div style="background:white;border-radius:12px;padding:11px 13px;border:1px solid #e2e8f0;">
+                                                <p style="font-size:9px;color:#94a3b8;font-weight:700;margin-bottom:8px;">KOMPOSISI ASET</p>
+                                                <div style="display:flex;flex-direction:column;gap:6px;">
+                                                    <div style="display:flex;align-items:center;gap:8px;">
+                                                        <div style="width:8px;height:8px;border-radius:50%;background:#16a34a;flex-shrink:0;"></div>
+                                                        <span style="font-size:9px;color:#64748b;flex:1;">Aset Likuid</span>
+                                                        <div style="flex:2;height:4px;background:#f1f5f9;border-radius:2px;overflow:hidden;"><div style="height:100%;width:25%;background:#16a34a;border-radius:2px;"></div></div>
+                                                        <span style="font-size:9px;font-weight:700;color:#16a34a;">Rp 120 Jt</span>
+                                                    </div>
+                                                    <div style="display:flex;align-items:center;gap:8px;">
+                                                        <div style="width:8px;height:8px;border-radius:50%;background:#f59e0b;flex-shrink:0;"></div>
+                                                        <span style="font-size:9px;color:#64748b;flex:1;">Semi-Likuid</span>
+                                                        <div style="flex:2;height:4px;background:#f1f5f9;border-radius:2px;overflow:hidden;"><div style="height:100%;width:38%;background:#f59e0b;border-radius:2px;"></div></div>
+                                                        <span style="font-size:9px;font-weight:700;color:#f59e0b;">Rp 185 Jt</span>
+                                                    </div>
+                                                    <div style="display:flex;align-items:center;gap:8px;">
+                                                        <div style="width:8px;height:8px;border-radius:50%;background:#94a3b8;flex-shrink:0;"></div>
+                                                        <span style="font-size:9px;color:#64748b;flex:1;">Tidak Likuid</span>
+                                                        <div style="flex:2;height:4px;background:#f1f5f9;border-radius:2px;overflow:hidden;"><div style="height:100%;width:37%;background:#94a3b8;border-radius:2px;"></div></div>
+                                                        <span style="font-size:9px;font-weight:700;color:#94a3b8;">Rp 180 Jt</span>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+ 
+                                    <!-- Slide 3 -->
+                                    <div class="ck-phone-screen" data-screen="3" style="position:absolute;inset:0;background:#f8fafc;opacity:0;transform:translateX(100%);">
+                                        <div style="background:linear-gradient(135deg,#0f172a,#1e293b);padding:48px 16px 20px;">
+                                            <p style="color:rgba(255,255,255,0.5);font-size:10px;margin-bottom:2px;">Dashboard AkFina</p>
+                                            <p style="color:white;font-weight:800;font-size:17px;">Prioritas Aksi Anda</p>
+                                        </div>
+                                        <div style="padding:14px;display:flex;flex-direction:column;gap:9px;">
+                                            <div style="background:white;border-radius:12px;overflow:hidden;border:1px solid #e2e8f0;">
+                                                <div style="background:#fef2f2;padding:10px 12px;border-bottom:1px solid #fee2e2;display:flex;align-items:center;gap:8px;">
+                                                    <span style="font-size:10px;background:#ef4444;color:white;font-weight:700;padding:2px 7px;border-radius:20px;white-space:nowrap;">Urgent</span>
+                                                    <p style="font-size:10px;font-weight:700;color:#991b1b;">Tingkatkan Dana Darurat ke Level 2</p>
+                                                </div>
+                                                <div style="padding:10px 12px;border-bottom:1px solid #f1f5f9;background:#fffbeb;">
+                                                    <div style="display:flex;align-items:center;gap:8px;margin-bottom:4px;">
+                                                        <span style="font-size:10px;background:#f59e0b;color:white;font-weight:700;padding:2px 7px;border-radius:20px;white-space:nowrap;">Penting</span>
+                                                        <p style="font-size:10px;font-weight:700;color:#92400e;">Review Budget Pengeluaran</p>
+                                                    </div>
+                                                    <p style="font-size:9px;color:#78350f;">Pengeluaran makan naik 23% bulan ini</p>
+                                                </div>
+                                                <div style="padding:10px 12px;">
+                                                    <div style="display:flex;align-items:center;gap:8px;margin-bottom:4px;">
+                                                        <span style="font-size:10px;background:#3b82f6;color:white;font-weight:700;padding:2px 7px;border-radius:20px;white-space:nowrap;">Rekomendasi</span>
+                                                        <p style="font-size:10px;font-weight:700;color:#1e40af;">Mulai Dana Pensiun</p>
+                                                    </div>
+                                                    <p style="font-size:9px;color:#1d4ed8;">Alokasi Rp 500rb/bln untuk mulai</p>
+                                                </div>
+                                            </div>
+                                            <p style="font-size:9px;color:#94a3b8;font-weight:700;text-transform:uppercase;letter-spacing:0.08em;">Tren Kekayaan Bersih</p>
+                                            <div style="background:white;border-radius:12px;padding:12px;border:1px solid #e2e8f0;">
+                                                <div style="display:flex;justify-content:space-between;margin-bottom:8px;"><span style="font-size:9px;color:#94a3b8;">6 bulan terakhir</span><span style="font-size:9px;font-weight:700;color:#16a34a;">↑ +12,4%</span></div>
+                                                <svg viewBox="0 0 200 60" style="width:100%" fill="none">
+                                                    <defs><linearGradient id="ckga2" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#22c55e" stop-opacity=".18"/><stop offset="100%" stop-color="#22c55e" stop-opacity="0"/></linearGradient></defs>
+                                                    <polygon points="0,52 40,44 80,36 120,24 160,14 200,6 200,60 0,60" fill="url(#ckga2)"/>
+                                                    <polyline points="0,52 40,44 80,36 120,24 160,14 200,6" stroke="#22c55e" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+                                                    <circle cx="200" cy="6" r="4" fill="#15803d" stroke="white" stroke-width="1.5"/>
+                                                </svg>
+                                            </div>
+                                            <!-- Quick Stats Row -->
+                                            <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:6px;">
+                                                <div style="background:white;border-radius:10px;padding:9px 6px;text-align:center;border:1px solid #e2e8f0;">
+                                                    <p style="font-size:7.5px;color:#94a3b8;margin-bottom:2px;">DSR</p>
+                                                    <p style="font-size:13px;font-weight:800;color:#16a34a;">32%</p>
+                                                    <p style="font-size:6.5px;color:#86efac;">✓ Sehat</p>
+                                                </div>
+                                                <div style="background:white;border-radius:10px;padding:9px 6px;text-align:center;border:1px solid #e2e8f0;">
+                                                    <p style="font-size:7.5px;color:#94a3b8;margin-bottom:2px;">Saving</p>
+                                                    <p style="font-size:13px;font-weight:800;color:#3b82f6;">38%</p>
+                                                    <p style="font-size:6.5px;color:#60a5fa;">✓ Baik</p>
+                                                </div>
+                                                <div style="background:white;border-radius:10px;padding:9px 6px;text-align:center;border:1px solid #e2e8f0;">
+                                                    <p style="font-size:7.5px;color:#94a3b8;margin-bottom:2px;">EF Level</p>
+                                                    <p style="font-size:13px;font-weight:800;color:#f59e0b;">L1</p>
+                                                    <p style="font-size:6.5px;color:#fbbf24;">3 bulan</p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                        </div>
+                    </div>
+                </div>
+ 
+            </div>
+        </div>
+    </section>
+
+    <script>
+        let ckCurrent = 0;
+        let ckAutoplay = null;
+        const ckTotal = 4;
+
+        function ckGoTo(step) {
+            ckCurrent = step;
+
+            // Update all step items
+            ['ck-s0', 'ck-s1', 'ck-s2', 'ck-s3'].forEach((id, i) => {
+                const el = document.getElementById(id);
+                if (el) el.classList.toggle('active', i === step);
+            });
+
+            // Update phone screens
+            document.querySelectorAll('.ck-phone-screen').forEach((el, i) => {
+                if (i === step) { el.style.opacity = '1'; el.style.transform = 'translateX(0)'; }
+                else if (i < step) { el.style.opacity = '0'; el.style.transform = 'translateX(-100%)'; }
+                else { el.style.opacity = '0'; el.style.transform = 'translateX(100%)'; }
+            });
+
+            ckResetAutoplay();
+        }
+
+        function ckResetAutoplay() {
+            if (ckAutoplay) clearInterval(ckAutoplay);
+            ckAutoplay = setInterval(() => ckGoTo((ckCurrent + 1) % ckTotal), 5000);
+        }
+
+        ckResetAutoplay();
+    </script>
+
+
+    <section id="pricing" class="py-24 bg-slate-50 border-t border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <span class="text-green-600 font-bold tracking-wider text-sm uppercase bg-green-100 px-3 py-1 rounded-full">Pricing</span>
+                <h2 class="text-3xl md:text-4xl font-bold text-slate-800 mt-4 mb-4">Investasi untuk Masa Depan</h2>
+                <p class="text-slate-500 max-w-2xl mx-auto text-lg">Mulai kelola strategi keuangan Anda dengan langkah yang terukur. Pilih akses yang sesuai dengan tahap perencanaan finansial Anda.</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 xl:grid-cols-4 gap-6">
+                <div class="border border-slate-200 rounded-3xl overflow-hidden flex flex-col bg-white hover-lift">
+                    <div class="bg-slate-100 text-slate-700 font-bold py-5 px-6 text-lg border-b border-slate-200">Foundation</div>
+                    <div class="p-6 flex-grow flex flex-col">
+                        <div class="flex items-end mb-6">
+                            <span class="text-sm text-slate-500 mb-1 mr-1 font-medium">Rp</span><span class="text-5xl font-extrabold tracking-tight">0</span><span class="text-sm text-slate-500 mb-1 ml-1 font-medium">/Bulan</span>
+                        </div>
+                        <button class="w-full py-3 bg-slate-100 text-slate-700 rounded-full font-bold hover:bg-slate-200 transition mb-8">Mulai Sekarang</button>
+                        <h4 class="font-bold text-sm mb-4 text-slate-800">Fitur Utama:</h4>
+                        <ul class="text-sm text-slate-600 space-y-4 flex-grow">
+                            <li class="flex items-start gap-2"><span class="text-green-500 font-bold">✓</span> Onboarding & Life Stage Setup</li>
+                            <li class="flex items-start gap-2"><span class="text-green-500 font-bold">✓</span> Input Cashflow & Budgeting Manual</li>
+                            <li class="flex items-start gap-2"><span class="text-green-500 font-bold">✓</span> Snapshot Hutang & Cicilan</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="border border-[#e6d5b8] rounded-3xl overflow-hidden flex flex-col bg-white hover-lift relative shadow-lg shadow-amber-900/5">
+                    <div class="absolute top-0 inset-x-0 h-1 bg-gradient-to-r from-amber-200 to-amber-400"></div>
+                    <div class="bg-amber-50/50 text-amber-900 font-bold py-5 px-6 text-lg border-b border-amber-100">Pillar</div>
+                    <div class="p-6 flex-grow flex flex-col">
+                        <div class="flex items-end mb-6">
+                            <span class="text-sm text-slate-500 mb-1 mr-1 font-medium">Rp</span><span class="text-5xl font-extrabold tracking-tight">19k</span><span class="text-sm text-slate-500 mb-1 ml-1 font-medium">/Bulan</span>
+                        </div>
+                        <button class="w-full py-3 bg-amber-50 border border-amber-200 text-amber-900 rounded-full font-bold hover:bg-amber-100 transition mb-8">Mulai Sekarang</button>
+                        <h4 class="font-bold text-sm mb-4 text-slate-800">Semua di Foundation, plus:</h4>
+                        <ul class="text-sm text-slate-600 space-y-4 flex-grow">
+                            <li class="flex items-start gap-2"><span class="text-amber-500 font-bold">✓</span> Sinkronisasi Otomatis Cashflow</li>
+                            <li class="flex items-start gap-2"><span class="text-amber-500 font-bold">✓</span> Analisis DSR & Debt Health</li>
+                            <li class="flex items-start gap-2"><span class="text-amber-500 font-bold">✓</span> Analisa Rasio Likuiditas</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="border-2 border-green-500 rounded-3xl overflow-hidden flex flex-col bg-white hover-lift relative shadow-xl shadow-green-900/10 transform md:-translate-y-2">
+                    <div class="absolute top-0 right-0 bg-green-500 text-white text-[10px] font-bold px-3 py-1 rounded-bl-lg uppercase tracking-wider">Most Popular</div>
+                    <div class="bg-green-50 text-green-800 font-bold py-5 px-6 text-lg border-b border-green-100">Shield</div>
+                    <div class="p-6 flex-grow flex flex-col">
+                        <div class="flex items-end mb-6">
+                            <span class="text-sm text-slate-500 mb-1 mr-1 font-medium">Rp</span><span class="text-5xl font-extrabold tracking-tight text-green-700">39k</span><span class="text-sm text-slate-500 mb-1 ml-1 font-medium">/Bulan</span>
+                        </div>
+                        <button class="w-full py-3 bg-green-600 text-white rounded-full font-bold hover:bg-green-700 transition mb-8 shadow-md shadow-green-600/20">Mulai Sekarang</button>
+                        <h4 class="font-bold text-sm mb-4 text-slate-800">Semua di Pillar, plus:</h4>
+                        <ul class="text-sm text-slate-600 space-y-4 flex-grow">
+                            <li class="flex items-start gap-2"><span class="text-green-500 font-bold">✓</span> Multi-Life Scenario Planning</li>
+                            <li class="flex items-start gap-2"><span class="text-green-500 font-bold">✓</span> Ecosystem Gatekeeper</li>
+                            <li class="flex items-start gap-2"><span class="text-green-500 font-bold">✓</span> Strategi Prioritas Pelunasan Hutang</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="border border-blue-200 rounded-3xl overflow-hidden flex flex-col bg-white hover-lift shadow-lg shadow-blue-900/5">
+                    <div class="bg-blue-50/50 text-blue-900 font-bold py-5 px-6 text-lg border-b border-blue-100">Architect</div>
+                    <div class="p-6 flex-grow flex flex-col">
+                        <div class="flex items-end mb-6">
+                            <span class="text-sm text-slate-500 mb-1 mr-1 font-medium">Rp</span><span class="text-5xl font-extrabold tracking-tight text-blue-800">59k</span><span class="text-sm text-slate-500 mb-1 ml-1 font-medium">/Bulan</span>
+                        </div>
+                        <button class="w-full py-3 bg-blue-50 border border-blue-200 text-blue-800 rounded-full font-bold hover:bg-blue-100 transition mb-8">Mulai Sekarang</button>
+                        <h4 class="font-bold text-sm mb-4 text-slate-800">Semua di Shield, plus:</h4>
+                        <ul class="text-sm text-slate-600 space-y-4 flex-grow">
+                            <li class="flex items-start gap-2"><span class="text-blue-500 font-bold">✓</span> Simulasi Rencana Hidup Panjang</li>
+                            <li class="flex items-start gap-2"><span class="text-blue-500 font-bold">✓</span> Proyeksi Anggaran Cerdas AI</li>
+                            <li class="flex items-start gap-2"><span class="text-blue-500 font-bold">✓</span> Audit Kualitas Aset Advanced</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="cta" class="py-20 bg-akfina-gradient text-white text-center rounded-[40px] mx-4 sm:mx-8 mb-4 shadow-2xl">
+        <div class="max-w-4xl mx-auto px-4">
+            <h2 class="text-3xl md:text-5xl font-bold mb-6 tracking-tight">Mulai Mengelola Keuangan dengan Lebih Terstruktur</h2>
+            <p class="mb-10 text-green-50 text-lg">Tidak perlu lagi spreadsheet yang rumit. Gunakan AkFina untuk melihat gambaran finansial Anda secara menyeluruh.</p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center items-center">
+                <a href="#" class="bg-white text-green-800 font-bold px-10 py-4 rounded-full hover:bg-slate-50 transition shadow-[0_10px_40px_rgba(255,255,255,0.2)] hover:scale-105 transform">Start Using AkFina</a>
+                <a href="#" class="border-2 border-white text-white font-bold px-10 py-4 rounded-full hover:bg-white/10 transition hover:scale-105 transform backdrop-blur-sm">Join Early Access</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="py-24 bg-[#e8f0e8] rounded-[40px] mx-4 sm:mx-8 my-12 relative overflow-hidden">
+        <div class="absolute top-0 right-0 w-64 h-64 bg-green-200 rounded-full mix-blend-multiply filter blur-[80px] opacity-60"></div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-2 gap-16 relative z-10">
+            <div>
+                <h2 class="text-3xl font-bold mb-8 text-green-900">Frequently Asked Questions</h2>
+                <div class="space-y-4">
+                    <div class="bg-white/80 backdrop-blur-sm p-5 rounded-2xl font-semibold text-slate-700 shadow-sm border border-white hover:bg-white transition cursor-pointer flex justify-between items-center group">Apakah data saya aman? <span class="text-green-500 group-hover:translate-y-1 transition-transform">↓</span></div>
+                    <div class="bg-white/80 backdrop-blur-sm p-5 rounded-2xl font-semibold text-slate-700 shadow-sm border border-white hover:bg-white transition cursor-pointer flex justify-between items-center group">Apakah saya harus mencatat transaksi harian? <span class="text-green-500 group-hover:translate-y-1 transition-transform">↓</span></div>
+                    <div class="bg-white/80 backdrop-blur-sm p-5 rounded-2xl font-semibold text-slate-700 shadow-sm border border-white hover:bg-white transition cursor-pointer flex justify-between items-center group">Apakah semua orang wajib punya semua fund? <span class="text-green-500 group-hover:translate-y-1 transition-transform">↓</span></div>
+                    <div class="bg-white/80 backdrop-blur-sm p-5 rounded-2xl font-semibold text-slate-700 shadow-sm border border-white hover:bg-white transition cursor-pointer flex justify-between items-center group">Apakah ini aplikasi investasi? <span class="text-green-500 group-hover:translate-y-1 transition-transform">↓</span></div>
+                </div>
+            </div>
+            
+            <div class="bg-white p-8 rounded-[32px] shadow-xl shadow-green-900/5 border border-white">
+                <h2 class="text-2xl font-bold mb-8 text-slate-800">Pertanyaan Lebih Lanjut? Hubungi Kami</h2>
+                <form class="space-y-5">
+                    <div class="grid grid-cols-2 gap-5">
+                        <div>
+                            <label class="text-xs font-bold text-slate-500 uppercase tracking-wider mb-2 block">Nama</label>
+                            <input type="text" class="w-full rounded-xl bg-slate-50 border-none px-4 py-3 focus:ring-2 focus:ring-green-500 transition outline-none">
+                        </div>
+                        <div>
+                            <label class="text-xs font-bold text-slate-500 uppercase tracking-wider mb-2 block">Email</label>
+                            <input type="email" class="w-full rounded-xl bg-slate-50 border-none px-4 py-3 focus:ring-2 focus:ring-green-500 transition outline-none">
+                        </div>
+                        <div>
+                            <label class="text-xs font-bold text-slate-500 uppercase tracking-wider mb-2 block">No Telp/HP</label>
+                            <input type="text" class="w-full rounded-xl bg-slate-50 border-none px-4 py-3 focus:ring-2 focus:ring-green-500 transition outline-none">
+                        </div>
+                        <div>
+                            <label class="text-xs font-bold text-slate-500 uppercase tracking-wider mb-2 block">Perusahaan</label>
+                            <input type="text" class="w-full rounded-xl bg-slate-50 border-none px-4 py-3 focus:ring-2 focus:ring-green-500 transition outline-none">
+                        </div>
+                    </div>
+                    <div>
+                        <label class="text-xs font-bold text-slate-500 uppercase tracking-wider mb-2 block">Pesan</label>
+                        <textarea rows="4" class="w-full rounded-xl bg-slate-50 border-none px-4 py-3 focus:ring-2 focus:ring-green-500 transition outline-none resize-none"></textarea>
+                    </div>
+                    <div class="flex justify-end pt-2">
+                        <button type="button" class="bg-green-700 text-white font-bold px-10 py-3.5 rounded-full hover:bg-green-800 transition shadow-lg shadow-green-700/30">Kirim Pesan</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+ <footer class="bg-[#0F172B] text-white">
+        <div class="max-w-7xl mx-auto px-6 py-12 grid grid-cols-1 md:grid-cols-4 gap-10">
+            <div class="space-y-4">
+                <div class="flex items-center gap-2">
+                    <img src="https://res.cloudinary.com/dnkkytylt/image/upload/v1772435259/Akfina_logo_alter_hmuigr.webp" alt="Akfina" loading="lazy" width="120" height="40">
+                </div>
+                <p class="text-sm text-gray-200 leading-relaxed">Wujudkan kesehatan finansial berkelanjutan. Kelola aset, pantau progres, dan capai target finansial Anda dengan lebih strategis.</p>
+            </div>
+ 
+            <div>
+                <h4 class="font-semibold text-lg mb-4">Kontak</h4>
+                <div class="space-y-3 text-sm text-gray-200">
+                    <div class="flex items-center gap-2">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7"></path><rect x="2" y="4" width="20" height="16" rx="2"></rect></svg>
+                        <span>support@akfina.id</span>
+                    </div>
+                    <div class="flex items-center gap-2">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384"></path></svg>
+                        <span>021 8267 8811</span>
+                    </div>
+                    <div class="flex items-center gap-2">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"></line></svg>
+                        <span>Instagram</span>
+                    </div>
+                    <div class="flex items-center gap-2">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect width="4" height="12" x="2" y="9"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+                        <span>LinkedIn</span>
+                    </div>
+                </div>
+            </div>
+ 
+            <div>
+                <h4 class="font-semibold text-lg mb-4">Alamat Kami</h4>
+                <p class="text-sm text-gray-200 leading-relaxed">
+                    Premier Serenity Blok J. 12,<br>
+                    Jl. KH. Agus Salim No.40E,<br>
+                    Bekasi Timur, Jawa Barat 17112<br>
+                    Indonesia
+                </p>
+            </div>
+ 
+            <div>
+                <h4 class="font-semibold text-lg mb-4">Navigasi</h4>
+                <ul class="space-y-2 text-sm text-gray-200">
+                    <li class="hover:text-white cursor-pointer"><a href="#why-akfina">Mengapa AkFina?</a></li>
+                    <li class="hover:text-white cursor-pointer"><a href="#core-features">Core Features</a></li>
+                    <li class="hover:text-white cursor-pointer"><a href="#pricing">Pricing</a></li>
+                    <li class="hover:text-white cursor-pointer"><a href="#faq">FAQ</a></li>
+                    <li class="hover:text-white cursor-point
